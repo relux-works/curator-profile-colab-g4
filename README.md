@@ -26,7 +26,6 @@ brew install relux-works/tap/curator
 curl -fsSLO https://github.com/relux-works/curator/releases/download/v0.15.1/curator_0.15.1_linux_amd64.deb
 sudo dpkg -i curator_0.15.1_linux_amd64.deb
 ```
-*(Alternatively, on macOS or Linux with `gh` or `cosign` installed: `curl -fsSL https://raw.githubusercontent.com/relux-works/curator/main/install.sh | sh`.)*
 
 ### 2. Install this profile (no `bootstrap` needed)
 
