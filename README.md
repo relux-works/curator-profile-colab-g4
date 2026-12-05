@@ -88,6 +88,24 @@ curator run claude --profile colab-g4-keeper
 
 ---
 
+## Use this profile with CocoaSkills on macOS
+
+With CocoaSkills 0.25.0 and profile v0.1.2, make sure `curl`, `ssh` and
+`ssh-keygen` are on your PATH. Install Codex CLI if you want to launch Codex.
+
+```sh
+csk profile install https://github.com/relux-works/curator-profile-colab-g4.git --as colab-g4-keeper
+csk profile exec colab-g4-keeper -- colab --help
+# Sign in once, in your own terminal.
+csk profile exec colab-g4-keeper -- colab usage
+csk run codex_cli --profile colab-g4-keeper --permissions native
+```
+
+The install builds `colab-glm53` and provisions `colab`. Both commands are
+on the agent's PATH when it starts. To pin this profile, append
+`--tag v0.1.2` to the install command. Checking `colab --help` requires no
+Google login or running GPU session.
+
 ## Direct Operator Commands (via `curator profile exec`)
 
 ```bash
