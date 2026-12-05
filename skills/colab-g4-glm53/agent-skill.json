@@ -22,11 +22,7 @@
       "pypi.org",
       "sdk.cloud.google.com"
     ],
-    "filesystem": [
-      "~/.ssh",
-      "~/.config/colab-cli",
-      "/tmp"
-    ],
+    "filesystem": "home-config",
     "exec": [
       "caffeinate",
       "colab",

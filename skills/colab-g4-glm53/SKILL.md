@@ -16,6 +16,8 @@ This skill provides two profile-provisioned commands on `PATH`:
 - `colab-glm53`: compiled Go orchestrator (`start`, `tunnel`, `stop`, `status`, `usage`, `sessions`, `auth-status`, `doctor`)
 - `colab`: official `google-colab-cli` provisioned automatically by Curator
 
+The default SSH key is `~/.ssh/id_ed25519_colab`. Set `COLAB_SSH_KEY` to select a different key. On macOS the auth check also looks for the legacy file `~/.config/colab-cli/token.json`. A background tunnel stores its PID, log and metadata under `/tmp/colab-tunnel-<session>-<port>.*`.
+
 ## Mandatory First Step: Non-Interactive Auth Preflight
 
 > **Sandbox note (Codex / macOS Seatbelt):** `colab-glm53` and `colab` require **OS Keychain / SecretService access and outbound network** (`colab.research.google.com`, `oauth2.googleapis.com`, SSH tunnels). If you are running inside a restricted sandbox (such as Codex CLI `native` / `workspace-write`), **always request unsandboxed / escalated execution** for `colab-glm53` and `colab` commands (or advise launching with `--yolo`).
