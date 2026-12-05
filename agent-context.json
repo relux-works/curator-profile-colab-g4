@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "name": "colab-g4-keeper",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "context": {
     "modules": [
       {
@@ -13,7 +13,7 @@
     "skills": {
       "colab-g4-glm53": {
         "git": "https://github.com/relux-works/curator-profile-colab-g4.git",
-        "revision": "2326d1c2a215ed6feda0cc150970e7342b8be393",
+        "revision": "0ea9ed73c007280884a38fcc07f0b052451a4358",
         "directory": "skills/colab-g4-glm53"
       }
     }
